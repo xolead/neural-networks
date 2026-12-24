@@ -4,7 +4,6 @@
 pip install -r requirements.txt
 
 ## Данные
-Положите в data/:
   КС-15P_in_out.csv, КС-16P_in_out.csv,
   КС-17P_in_out.csv, КС-19P_in_out.csv
 (разделитель `;`, колонки DateTime, P_in, P_out; `,` в числах — ок)
