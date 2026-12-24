@@ -22,6 +22,9 @@ streamlit run app.py
 ## Оценка качества (backtest за 30 дней)
 python evaluate.py
 
+## Дополнительно: метрики train / val / test
+python report_metrics.py
+
 ## Что делает модель
 Одна LightGBM-модель на P_in и одна на P_out, КС — категориальный признак.
 Признаки:
