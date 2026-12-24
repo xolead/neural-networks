@@ -1,0 +1,9 @@
+KS;target;train_sec;trees;rows_train;rows_val;early_stopping
+КС-15;P_in;0.17;66;23650;2627;True
+КС-15;P_out;0.13;33;23650;2627;True
+КС-16;P_in;0.18;63;23650;2627;True
+КС-16;P_out;0.14;37;23650;2627;True
+КС-17;P_in;0.14;42;23650;2627;True
+КС-17;P_out;0.13;27;23650;2627;True
+КС-19;P_in;0.34;244;23650;2627;True
+КС-19;P_out;0.15;54;23650;2627;True
