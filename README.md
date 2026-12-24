@@ -41,21 +41,6 @@ pip install -r requirements.txt
 
 Будут установлены: `pandas`, `numpy`, `lightgbm`, `streamlit`, `openpyxl`, `packaging`, `psutil`.
 
-### 3. Подготовка данных
-
-Положите в папку `data/` четыре файла:
-
-```text
-data/
-├── КС-15P_in_out.csv
-├── КС-16P_in_out.csv
-├── КС-17P_in_out.csv
-└── КС-19P_in_out.csv
-```
-
-Формат файлов описан в разделе «Данные».
-
----
 
 ## Быстрый старт
 
